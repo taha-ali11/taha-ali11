@@ -132,12 +132,15 @@ My goal isn't just to write code—it's to build products people genuinely enjoy
 ## 🗄️ Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,firebase" />
+<img src="https://skillicons.dev/icons?i=mysql,firebase,mongodb,supabase" />
 </p>
 
 - MySQL
 - Firebase Firestore
 - Firebase Realtime Database
+- Docker
+- MongoDB
+- Supabase
 
 ---
 
@@ -171,13 +174,11 @@ My goal isn't just to write code—it's to build products people genuinely enjoy
 ## 📚 Currently Exploring
 
 <p>
-<img src="https://skillicons.dev/icons?i=ts,docker,mongodb,supabase" />
+<img src="https://skillicons.dev/icons?i=ts,docker" />
 </p>
 
 - TypeScript
-- Docker
-- MongoDB
-- Supabase
+- n8n
 - AI Integration Workflows
 - Advanced System Design
 
@@ -192,17 +193,17 @@ React / Next.js           ██████████████████
 
 JavaScript                ███████████████████░ 90%
 
-Backend Development       ████████████████░░░░ 80%
+Backend Development       ██████████████████░░ 90%
 
-Database Design           ███████████████░░░░░ 75%
+Database Design           ██████████████████░░ 90%
 
-UI / UX                   ██████████████████░░ 90%
+UI / UX                   ███████████████████░ 90%
 
-Performance Optimization  ██████████████████░░ 90%
+Performance Optimization  ███████████████████░ 98%
 
-Deployment                █████████████████░░░ 85%
+Deployment                ██████████████████░░ 95%
 
-AI Integration            ████████████░░░░░░░░ 60%
+AI Integration            ██████████████████░░ 85%
 ```
 
 ---
