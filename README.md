@@ -2,7 +2,7 @@
 
 # <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hi, I'm Taha Ali Butt
 
-### Full-Stack Web Developer • Building Modern Digital Experiences
+### Full-Stack Web Developer & Ai Engineer • Building Modern Digital Experiences
 
 <p>
 I build fast, scalable, and user-focused web applications using modern technologies.<br>
@@ -88,7 +88,7 @@ My goal isn't just to write code—it's to build products people genuinely enjoy
 
 ## 📍 Quick Facts
 
-- 💻 Full-Stack Web Developer
+- 💻 Full-Stack Web Developer & Ai Engineer
 - 🏢 Founder of AlphaGeeks
 - 🌍 Based in Lahore, Pakistan
 - 🎓 ADP Computer Science Graduate
@@ -351,6 +351,35 @@ Build an intelligent operating system that helps agencies streamline workflows, 
 - Firebase
 
 🔗 **Website:** https://americanask4logistics.us
+
+---
+
+### 💊 MediPOS — Pharmacy Management System
+
+**MediPOS** is a modern **desktop pharmacy management & POS system** built for real-world pharmacy operations. Designed as a **local-first application**, it provides fast, reliable pharmacy workflows without requiring a constant internet connection.
+
+**What I built:**
+- 🧾 Complete **Point of Sale (POS)** workflow
+- 💊 Medicine & batch management
+- 📦 FEFO-based inventory tracking
+- ⏳ Expiry & near-expiry management
+- 💰 Tablet, strip & box pricing calculations
+- 🏷️ Per-item discount handling
+- 👥 Customer management with phone-based search
+- 💳 Cash & credit payments
+- 🖨️ Invoice generation & printing
+- 🔐 Admin & User role-based access
+- 🌐 English / Urdu support
+- 💾 Local SQLite database with transaction-safe operations
+- ⌨️ Keyboard-friendly pharmacy counter workflow
+
+**Tech Stack:**  
+`Electron` `React 19` `Vite` `Node.js` `better-sqlite3` `SQLite` `Tailwind CSS`
+
+**Architecture:**  
+Local-first desktop application with a foundation for future **cloud synchronization**.
+
+> 🚧 **Status:** Actively under development
 
 
 ---
